@@ -42,3 +42,4 @@ while again.lower() == "yes":
             player = "X"
     again = input("Would you like to play again (yes or no)?: ")
 print("Okay, see you next time!")
+#ps : I know this code is not perfect, but I am still learning. If you have any suggestions, please let me know!git
