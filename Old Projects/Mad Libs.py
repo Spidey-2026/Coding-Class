@@ -12,7 +12,7 @@ place = input("Enter somewhere you like to go: ")
 
 while True:
     stories = [
-        f"{name} once told me they saw a gigantaun {animal}, and it {verb}s so much! They told me that they ran away and bumped into {person}! Then they both got chased by the {animal}! How terrifing!",
+        f"{name} once told me they saw a gigantaun {animal}, and it {verb}(s) so much! They told me that they ran away and bumped into {person}! Then they both got chased by the {animal}! How terrifing!",
 
         f"I saw a talking {animal} while I was walking to school with {person}, and we got so scared! It's eyes changed colour, and at the moment they were {colour}! {verb}!",
 
